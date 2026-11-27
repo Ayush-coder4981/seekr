@@ -1,0 +1,2 @@
+import type { Config } from "tailwindcss";
+export default { darkMode: ["class"], content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"], theme: { extend: { colors: { canvas: "hsl(var(--canvas))", panel: "hsl(var(--panel))", ink: "hsl(var(--ink))", muted: "hsl(var(--muted))", line: "hsl(var(--line))", brand: "hsl(var(--brand))" }, boxShadow: { panel: "0 12px 32px rgba(15, 23, 42, .06)" } } }, plugins: [] } satisfies Config;

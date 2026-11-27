@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --canvas: 36 33% 98%; --panel: 0 0% 100%; --ink: 222 47% 11%; --muted: 215 16% 47%; --line: 220 18% 91%; --brand: 243 75% 59%; }
+.dark { --canvas: 225 22% 8%; --panel: 224 19% 11%; --ink: 210 40% 96%; --muted: 215 16% 67%; --line: 222 15% 20%; --brand: 245 85% 70%; }
+* { border-color: hsl(var(--line)); }
+html { background: hsl(var(--canvas)); }
+body { min-height: 100vh; color: hsl(var(--ink)); background: hsl(var(--canvas)); font-family: ui-sans-serif, system-ui, sans-serif; }
+::selection { background: hsl(var(--brand) / .2); }
+button, input, textarea { font: inherit; }
+.focus-ring { @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-canvas; }
